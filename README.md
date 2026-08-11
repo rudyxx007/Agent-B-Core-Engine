@@ -56,6 +56,12 @@ Hosted on **Modal**, a scheduled Cron job triggers this exact sequence every sin
 
 ---
 
+> [!NOTE]
+> **⚠️ Modal Credit Limitation:**  
+> Due to Modal's $1/month free tier credit limit (without adding a payment method), Agent-B's daily pipeline may experience disruptions or stop running once the monthly credit is exhausted. If the system appears inactive, check the **Dashboard logs** for pipeline errors or crash reports. This limitation can be resolved by upgrading to Modal's paid tier for uninterrupted serverless execution.
+
+---
+
 ## 📂 Codebase Geography
 
 ```text
